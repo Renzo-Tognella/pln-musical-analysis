@@ -1,14 +1,12 @@
-# Projeto: (substitua pelo nome do projeto quando estiver definido)
+# Projeto: 
+MusicalAnalysis
 
-## Equipe: (substitua pelo nome da equipe)
+## Equipe: 
+OsVrumVruns
 
-## Descrição: (descreva seu projeto quando estiver definido)
+## Descrição: 
+A partir de dados musicais de 1959 a 2023, pretendemos analisar a evolução das temáticas e sentimentos presentes nas canções, além de correlacionar eventos do mundo real com elas.
 
-## Membros: (liste os membros informando nome, RA, login gitlab, curso, universidade. siga o exemplo abaixo)
-
-Nome Membro 01, RA_Membro_01, login_membro_01, BSI, UTFPR
-
-Nome Membro 02, RA_Membro_02, login_membro_02, EC, UTFPR
-
-Nome Membro 03, RA_Membro_03, login_membro_03, PPGCA, UTFPR
-
+## Membros: 
+* Doglas Franco Maurer da Rocha, 2450054, doglasrocha, BSI, UTFPR
+* Renzo Tognella De Rosa, 2413949, Renzo-Tognella, BSI, UTFPR
